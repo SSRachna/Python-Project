@@ -8,6 +8,13 @@ The application allows users to upload multiple PDF question papers. It extracts
 
 The system uses **TF-IDF Vectorization and Cosine Similarity** to compare questions and predict potentially repeated questions based on textual similarity.
 
+
+**ARCHITECTURAL WORKFLOW**
+
+<img width="864" height="1152" alt="ARCHITECTUAL WORKFLOW" src="https://github.com/user-attachments/assets/355e6c08-bfd6-42a6-8f90-efc3e88d3454" />
+
+
+
 ## 2. Objectives
 
 - Automate the extraction of questions from PDF question papers.
